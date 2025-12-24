@@ -1,0 +1,17 @@
+*{
+box-sizing: border-box;
+}
+
+.flex-contenire {
+display: flex;
+justify-content: center;
+}
+
+.item {
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    padding: 10px;
+    border: 5px solid darkred;
+    margin: 10px;
+}

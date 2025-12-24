@@ -1,0 +1,332 @@
+@font-face {
+  font-display: swap;
+  font-family: 'Poppins';
+  font-weight: 300;
+  src: url('../fonts/poppins-v24-latin-300.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/poppins-v24-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/poppins-v24-latin-600.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Poppins';
+  font-weight: 900;
+  src: url('../fonts/poppins-v24-latin-900.woff2') format('woff2');
+}
+
+:root {
+  --color-primary-dark: #31261a;
+  --color-secondary-dark: #a28268;
+  --color-primary-light: #faf4ea;
+  --color-brand-light: #819b57;
+  --color-brand-dark: #465929;
+  --color-brand-light2: #cfcfbc;
+}
+
+/* Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--color-primary-dark);
+  background-color: var(--color-primary-light);
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-top: 0;
+}
+
+address {
+  font-style: normal;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.section {
+  padding: 48px 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* button-section */
+.button {
+  padding: 16px 32px;
+  color: var(--color-primary-light);
+  background: var(--color-brand-light);
+  border: 2px solid var(--color-brand-light);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.button:hover {
+  color: var(--color-brand-dark);
+  background-color: transparent;
+}
+
+/*.button:focus {
+    background-color: hotpink;
+} */
+
+/* Link */
+.link {
+  text-decoration: none;
+  color: var(--color-primary-light);
+}
+
+.link:hover {
+  color: var(--color-brand-light);
+}
+
+/* Header */
+.header {
+  background-color: rgb(107, 102, 102);
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  gap: 40px;
+}
+
+.header-menu {
+  display: flex;
+  gap: 64px;
+  flex-grow: 1;
+  justify-content: center;
+}
+
+/* hero-sections */
+.hero-section {
+  padding: 272px 0;
+  background-image: url('../images/glawfon.jpg');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+}
+
+.hero-title {
+  margin-bottom: 0;
+  color: var(--color-primary-light);
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  font-size: 128px;
+  font-weight: 900;
+}
+
+.hero-title span {
+  color: var(--color-brand-light);
+}
+
+/*advantages-sections */
+.advantages-section {
+  padding: 16px 0;
+  background-color: var(--color-brand-light);
+}
+
+.advantages-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.advantages-item {
+  color: var(--color-primary-light);
+  font-size: 20px;
+  font-weight: 300;
+}
+
+.section-title {
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 1.3;
+}
+
+.section-title.centered {
+  text-align: center;
+}
+
+.accent-ttile {
+  color: var(--color-brand-dark);
+}
+
+/* Traditions-Section */
+.traditions-section {
+  padding-top: 96px;
+}
+
+.tradition-title {
+  margin-bottom: 42px;
+}
+
+.traditions-text .brand {
+  color: var(--color-brand-light);
+  font-weight: 600;
+}
+
+.traditions-text .uppercase {
+  color: var(--color-brand-light);
+  text-transform: uppercase;
+}
+
+.traditions-text:last-child {
+  max-width: 340px;
+}
+
+.traditions-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.traditions-content {
+  max-width: 710px;
+}
+
+/* Chef-Section */
+.chef-title {
+  margin-bottom: 16px;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.chefs-title {
+  max-width: 532px;
+  margin: 0 auto 80px;
+}
+
+.chefs-title::before {
+  border: 2px solid var(--color-brand-light2);
+  width: 352px;
+  display: block;
+  content: '';
+}
+
+.chefs-title::after {
+  border: 2px solid var(--color-brand-light2);
+  width: 352px;
+  display: block;
+  content: '';
+}
+
+.chef-photo {
+  border-radius: 4px 4px 4px 200px;
+  box-shadow: -16px 16px 0 0 var(--color-primary-light),
+    -16px 16px 0 2px var(--color-secondary-dark);
+}
+
+/* format-secton */
+.formats-list {
+  padding: 24px;
+  display: flex;
+  gap: 20px;
+}
+
+.format-card {
+  height: 444px;
+  border: 1px solid lightgray; /* remove */
+  border-radius: 16px;
+  flex: 1;
+  padding: 40px 20px;
+  min-width: 0;
+  word-wrap: break-word;
+  background-image: linear-gradient(
+    180deg,
+    rgba(49, 38, 26, 0) 55.21%,
+    rgba(49, 38, 26, 0.71) 72.92%,
+    var(--color-primary-dark) 100%
+  );
+}
+
+.format-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.formats-title {
+  margin-bottom: 80px;
+}
+
+.format-txt {
+  font-size: 14px;
+  font-weight: 300;
+}
+
+/* Contact-section */
+.contact-title {
+  margin-bottom: 16px;
+}
+
+/* Footer */
+.address-link {
+  color: var(--color-primary-light);
+  font-size: 16px;
+  font-weight: 300;
+  text-decoration: none;
+}
+
+.address-link:hover {
+  color: var(--color-brand-light);
+}
+
+.address-copyright {
+  font-size: 14px;
+}
+
+.footer {
+  background-image: url('../images/footer2.png');
+  background-color: var(--color-primary-dark);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
